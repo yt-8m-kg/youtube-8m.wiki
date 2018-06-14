@@ -1,1 +1,2 @@
-* [Large-scale Video Classification with Convolutional Neural Networks(2014) - Andrej Karpathy, et al](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf)
+* [Large-scale Video Classification with Convolutional Neural Networks - Andrej Karpathy, et al(2014)](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf)
+* [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer(MoE) - Noam Shazeer, et al (2017)](https://arxiv.org/pdf/1701.06538.pdf)
