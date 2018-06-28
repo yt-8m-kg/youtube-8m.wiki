@@ -4,8 +4,8 @@
     * 비디오의 중심 내용에 해당하는 label을 선정
     * 단순히 영상에 포함되었다고 label에 포함되지는 않음
     * ex> a video biking on dirt roads and cliffs
-      * Label: Mountaing Biking
-      * Not: Dirt, Road, Sky, ....
+      * 정답: Mountaing Biking
+      * 오답: Dirt, Road, Sky, ....
   * Dataset preprocessing
     * 프레임별로 디코딩: 1초당 1 프레임씩 샘플링 -> 최대 360초
       * motion 정보는 어느정도 사라졌다고 볼 수 있음
