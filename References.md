@@ -1,5 +1,13 @@
 [On datasets]
 * [YouTube-8M: A Large-Scale Video Classification Benchmark](https://arxiv.org/pdf/1609.08675.pdf)
+  * Dataset preprocessing
+    * 프레임별로 디코딩: 1초당 1 프레임씩 샘플링 -> 최대 360초
+      * motion 정보는 어느정도 사라졌다고 볼 수 있음
+    * 디코딩된 프레임들을 각각 ImageNet에서 학습시킨 Inception Network로 feature를 뽑아냄 -> 초당 2048 dim
+    * PCA(w/ whitening) + quantization으로 feature 압축 -> 초당 1024 dim
+    * Video Feature
+      * 전체 프레임의 평균, 표준편차, Top5 통계량(?)을 concat -> normalization
+      * 어떤 형태인지 좀 더 조사 필요
 
 [Video Classification]
 * [Large-scale Video Classification with Convolutional Neural Networks - Andrej Karpathy, et al (2014)](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf)
