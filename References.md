@@ -41,3 +41,13 @@
     * feature간 연관성 학습 가능
     * classification 레이어에서 사용하면 output label간의 연관성도 학습가능
     * 이 팀은 audio, video feature를 합친 후, 그리고 classfication 에서 사용함
+* [#3 Temporal Modeling Approaches for Large-scale Youtube-8M Video Understanding](https://arxiv.org/pdf/1707.04555.pdf)
+  * 2-Stream Sequence Model
+    * Audio, RGB 각각 Bidirectional Model with Attention으로 학습 후 concat
+  * Temporal Residual Neural Network
+    * Temporal ResCNN 이라는 기법을 활용해서 concat(Audio, RGB)한 프레임 데이터를 임의의 길이(1024)의 temporal feature 변환.
+    * 이렇게 변환한 feature를 아래 소개할 Sequence Model의 input으로 활용
+  * Fast-Forward Sequence Model
+    * 7-depth 의 LSTM/GRU 레이어 구성
+    * Fast-Connection이라는 layer를 LSTM/GRU의 depth 사이에 위치시킴
+    * FC는 7-depth의 LSTM/GRU를 전부 거치지 않고 건너뛸 수 있도록 하는 역할로 학습
