@@ -25,3 +25,15 @@
 [Bi-LSTM]
 
 - https://ratsgo.github.io/natural%20language%20processing/2017/10/22/manning/
+
+[Previous challenge papers]
+* [#1 Learnable pooling with Context Gating for video classiﬁcation](https://arxiv.org/pdf/1706.06905.pdf)
+  * learnable pooling
+    * Frame 데이터를 합치는 방법
+    * 대회에서 제공한 video 데이터셋은 average pooling을 적용한 것
+    * NetVLAD, NetFV 등을 사용하면 differentiable해서 학습이 가능해짐
+  * Context Gating
+    * Y = tf.multiply(tf.sigmoid(tf.matmul(W, X) + b), X)
+    * feature간 연관성 학습 가능
+    * classification 레이어에서 사용하면 output label간의 연관성도 학습가능
+    * 이 팀은 audio, video feature를 합친 후, 그리고 classfication 에서 사용함
