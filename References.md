@@ -18,6 +18,7 @@
   * 하나의 MOE 레이어 안에 n개의 expert network를 두고 한개의 gating network가 example마다 어떤 expert를 어느정도로 활성화시킬지 결정.
   * gating network의 아웃풋은 softmax. 단 활성화시키지 않을 네트워크는 -inf 값을 줘서 softmax시 0으로 맞춤.
   * 논문의 실험에서는 수천개의 expert를 사용.
+
 [Video Classification]
 * [Large-scale Video Classification with Convolutional Neural Networks - Andrej Karpathy, et al (2014)](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf)
 * [Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer(MoE) - Noam Shazeer, et al (2017)](https://arxiv.org/pdf/1701.06538.pdf)
