@@ -18,6 +18,7 @@
   * 하나의 MOE 레이어 안에 n개의 expert network를 두고 한개의 gating network가 example마다 어떤 expert를 어느정도로 활성화시킬지 결정.
   * gating network의 아웃풋은 softmax. 단 활성화시키지 않을 네트워크는 -inf 값을 줘서 softmax시 0으로 맞춤.
   * 논문의 실험에서는 수천개의 expert를 사용.
+  * 이번 챌린지에서는 보통 수십개정도의 experts를 사용하는 것으로 보임.
 
 [Video Classification]
 * [Large-scale Video Classification with Convolutional Neural Networks - Andrej Karpathy, et al (2014)](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/42455.pdf)
@@ -51,3 +52,11 @@
     * 7-depth 의 LSTM/GRU 레이어 구성
     * Fast-Connection이라는 layer를 LSTM/GRU의 depth 사이에 위치시킴
     * FC는 7-depth의 LSTM/GRU를 전부 거치지 않고 건너뛸 수 있도록 하는 역할로 학습
+* [#4 Aggregating Frame-level Features for Large-Scale Video Classification](https://static.googleusercontent.com/media/research.google.com/en//youtube8m/workshop2017/c03.pdf)
+  * RNN
+    * Bidirectional vanilla RNN/LSTM/GRU 사용
+    * 비디오의 중간부분이 중요한 내용을 담고 있을것이라는 판단 하에 인풋 프레임을 반으로 나눠서 각각을 Bidirectional RNN으로 학습하고 결과를 concat하는 방법도 사용. (이 방법으로 약간의 성능 향상 이룸.)
+    * Frame의 변화 양샹을 캐치하기위해 프레임간의 차이를 인풋으로 하는 모델도 사용.
+  * NetVLAD
+    * Frame 레벨의 feature들을 합쳐서 Video 레벨의 feature로 만드는 기법
+    * RNN 보다 연산이 적음.
