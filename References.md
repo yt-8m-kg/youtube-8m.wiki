@@ -59,4 +59,7 @@
     * Frame의 변화 양샹을 캐치하기위해 프레임간의 차이를 인풋으로 하는 모델도 사용.
   * NetVLAD
     * Frame 레벨의 feature들을 합쳐서 Video 레벨의 feature로 만드는 기법
-    * RNN 보다 연산이 적음.
+    * RNN 보다 연산량이 적음.
+  * Ensenble
+    * Intramodel: 한 개의 모델을 학습할 때 epoch 중간중간 모델을 저장. 저장된 모델들 간의 앙상블 구성.
+    * Intermodel: 여러가지 다른 종류의 모델들을 앙상블로 구성.
